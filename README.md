@@ -6,7 +6,7 @@ For this project, I completed an initial data exploration, chose correlated feat
 
 I then ran and compared the prediction results from a variety of models such as linear regression, polynomial regression, AdaBoosting methods, random forest, Convolutional Neural Networks, K-nearest neighbors, Bayesian ridge regression, L1 and L2 regularization methods for regression, and completed hyperparameter tuning. All the results and graphs are in the Jupyter Notebook. 
 
-There is a report that went with this but I am not 100% sure that I can upload it here as we only had permissions to upload the code! Please send me a message if you are interested in reading the report. 
+There is a report that went with this, and if you are interested in reading it, please send me a message!
 
 
 # Running instructions
